@@ -8,6 +8,7 @@ draft: false
 Juliette Regimbal is a researcher at [Hitachi Energy](https://www.hitachienergy.com/) where she works on human-computer interaction in power systems.
 Recently, they completed a PhD in electrical engineering at the [Shared Reality Lab](https://srl.mcgill.ca) at McGill University.
 Juliette's research interests include audio and haptic interfaces, creativity support, accessibility, qualitative research methods, software architecture, and music technology.
+She is a member of the Ordre des ingénieurs du Québec.
 Outside of work, Juliette enjoys cooking, teaching, photography, software-defined radio, good coffee, and *Star Trek*.
 
 Her projects include:
